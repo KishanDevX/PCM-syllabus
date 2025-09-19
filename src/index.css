@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.btn {
+  @apply m-5 cursor-pointer hover:scale-125 transition-all ease-in-out text-white text-center bg-gray-400/10 p-5 border-5 font-bold border-white rounded-2xl capitalize;
+}
+
+.fullBg {
+  @apply bg-gray-800 flex h-screen w-full items-center justify-center;
+}
+
+.title {
+  @apply font-bold text-white/95 mb-10 uppercase;
+}
